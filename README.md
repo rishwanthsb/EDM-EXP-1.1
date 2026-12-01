@@ -61,7 +61,7 @@ Step 5: Trimming and Adding Dimensions
 
 3. Include all the specified dimensions: Ø20, Ø32, Ø40, Ø66, R64, R20, R10, R7, R6 and the linear measurements 65, 26, 24 and 47 mm.
 
-## SKETCHS
+## SKETCHES
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
