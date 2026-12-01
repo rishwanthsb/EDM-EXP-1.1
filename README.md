@@ -26,6 +26,7 @@ Step 1: Preparing the Workspace and Reference Axes
 
 <img width="393" height="630" alt="Screenshot 2026-12-01 105242" src="https://github.com/user-attachments/assets/44cb7317-ac3a-4f83-a052-09dffe17fec7" />
 
+
 Step 2: Developing the Central Profile
 
 1. Draw two reference circles from the main origin: an inner circle of Ø40 mm (R20 mm) and an outer pitch circle of Ø66 mm (R33 mm).
@@ -37,6 +38,8 @@ Step 2: Developing the Central Profile
 
 <img width="412" height="542" alt="image" src="https://github.com/user-attachments/assets/6131ad04-2431-49b4-831f-7a20e6ed5275" />
 
+
+
 Step 3: Forming the Outer Lugs and Circular Ends
 
 1. Top Lug: At a position 65 mm above the centre, draw an inner hole of Ø20 mm (R10 mm) and an outer boundary circle of Ø32 mm (R16 mm).
@@ -45,6 +48,9 @@ Step 3: Forming the Outer Lugs and Circular Ends
 
 3. Left and Right Lower Lugs: Position their centres 47 mm on either side of the vertical centreline and 26 mm below the main centre. On the left side, provide an inner hole of R7 mm and an outer curve of R10 mm. On the right side, create an outer curve of R10 mm with a symmetrical arrangement.
 <img width="368" height="560" alt="image" src="https://github.com/user-attachments/assets/f0e1d0ec-12a4-4fbd-9238-3355ddfcaba7" />
+
+
+
 Step 4: Constructing Connecting Tangent Arcs and Fillets
 
 1. Upper Outer Curves: Join the outer boundary of the top lug with the central profile using concave arcs of R64 mm on both sides through the Tangent-Tangent-Radius (TTR) Fillet method.
