@@ -25,6 +25,7 @@ Step 1: Preparing the Workspace and Reference Axes
    - Locate the bottom circle centre 24 mm below the middle horizontal reference line, resulting in a position 50 mm below the central axis.
 
 <img width="393" height="630" alt="Screenshot 2026-12-01 105242" src="https://github.com/user-attachments/assets/44cb7317-ac3a-4f83-a052-09dffe17fec7" />
+
 Step 2: Developing the Central Profile
 
 1. Draw two reference circles from the main origin: an inner circle of Ø40 mm (R20 mm) and an outer pitch circle of Ø66 mm (R33 mm).
